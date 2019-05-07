@@ -10,6 +10,7 @@ If there's something you think you can improve, feel free to create an issue, ex
 
 We're going to follow semantic versioning once we hit v1.0 - we're just not there yet so don't worry about version numbers for now.
 
+LETS GET CODING!
 
 Tips:
 * if using VS Code, the extension [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) will color comments throughout the code to add emphasis. You are not required to use the extension, and it doesn't detract a ton to not use it, as the code will still visually have meaning when you see the symbols.
