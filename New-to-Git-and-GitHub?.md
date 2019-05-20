@@ -6,7 +6,7 @@ Here are some resources to help you get going. Remember that Master should alway
 3. Submit a pull request from your fork to CrankShaft Master. (If your PR is related to an issue please post the issue number in your PR) At a later point in time we will have a develop or version number branch to PR to instead, but don't worry about that for now.
 4. We review, suggest changes if necessary, and approve and merge the changes.
 
-
+## Learning git itself
 * Learn by doing using [GitHub Lab](https://lab.github.com/)
 * [GitHub has tons of great guides](https://guides.github.com/)
 * [GitHub Flow](https://guides.github.com/introduction/flow/) will help you understand the best practice for dealing with branches.
