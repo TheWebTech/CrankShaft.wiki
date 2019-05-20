@@ -18,6 +18,8 @@ When submitting a pull request or resolving an issue it's helpful to note the is
  There are GUI programs that can make it easier to understand. 
 * [GitHub Desktop](https://desktop.github.com/)
 * [SourceTree](https://www.sourcetreeapp.com/)
+* Once comfortable with either command line or with how git works, [VS Code](https://code.visualstudio.com/) has a [great git system](https://code.visualstudio.com/docs/editor/versioncontrol) built in.
+
 
 ## Semantic versioning
 we're not yet at a point where we're at a first real release, once we are we will use [semantic versioning](https://semver.org/) - to make it easy, the primary contributors will be the ones changing the version number, it just helps to understand what semantic versioning is as it's useful and may come in handy on future projects.
