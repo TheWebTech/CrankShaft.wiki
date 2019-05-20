@@ -1,4 +1,3 @@
-# New Git/GitHub or Open Source?
 Here are some resources to help you get going. Remember that Master should always be stable working code because of that we never directly edit Master on the main CrankShaft Repo. You can do this safely on a fork if you want.
 
 ## Basic jist 
